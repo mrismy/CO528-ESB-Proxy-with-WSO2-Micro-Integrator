@@ -1,0 +1,10 @@
+---
+key: "Research_Groups-Vision-1.0.0"
+name : "Research_Groups-Vision"
+displayName : "Research_Groups-Vision"
+description: "Research_Groups-Vision"
+version: "1.0.0"
+serviceUrl: "https://{MI_HOST}:{MI_PORT}research-groups/v1/vision"
+definitionType: "OAS3"
+securityType: "BASIC"
+mutualSSLEnabled: false
