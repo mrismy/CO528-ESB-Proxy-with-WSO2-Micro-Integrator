@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<api name="Research_Groups-Vision" context="research-groups/v1/vision/" xmlns="http://ws.apache.org/ns/synapse">
+<api name="Research_Groups-Vision" context="/research-groups/v1/vision/" xmlns="http://ws.apache.org/ns/synapse">
     <resource methods="GET" uri-template="/">
         <inSequence>
             <call>
                 <endpoint key="rg-computer-vision"/>
             </call>
-            <datamapper config="resources:datamapper/rg-details-data-mapper/rg-details-data-mapper.dmc" inputSchema="resources:datamapper/rg-details-data-mapper/rg-details-data-mapper_inputSchema.json" outputSchema="resources:datamapper/rg-details-data-mapper/rg-details-data-mapper_outputSchema.json"/>
+            <datamapper config="resources:datamapper/rg-details-data-mapper1/rg-details-data-mapper1.dmc" inputSchema="resources:datamapper/rg-details-data-mapper1/rg-details-data-mapper1_inputSchema.json" outputSchema="resources:datamapper/rg-details-data-mapper1/rg-details-data-mapper1_outputSchema.json"/>
             <respond/>
         </inSequence>
         <faultSequence>

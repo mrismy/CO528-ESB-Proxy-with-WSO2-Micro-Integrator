@@ -69,6 +69,30 @@
       <file>rg-details-data-mapper_outputSchema.json</file>
       <path>/_system/governance/mi-resources/datamapper/rg-details-data-mapper</path>
       <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-details-data-mapper1_rg-details-data-mapper1_dmc" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-details-data-mapper1.dmc</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-details-data-mapper1</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-details-data-mapper1_rg-details-data-mapper1_inputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-details-data-mapper1_inputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-details-data-mapper1</path>
+      <mediaType>text/plain</mediaType>
+      <properties></properties>
+    </item>
+  </artifact>
+  <artifact name="resources_datamapper_rg-details-data-mapper1_rg-details-data-mapper1_outputSchema_json" groupId="com.microintegrator.projects" version="1.0.0" type="registry/resource" serverRole="EnterpriseIntegrator">
+    <item>
+      <file>rg-details-data-mapper1_outputSchema.json</file>
+      <path>/_system/governance/mi-resources/datamapper/rg-details-data-mapper1</path>
+      <mediaType>text/plain</mediaType>
       <properties/>
     </item>
   </artifact>

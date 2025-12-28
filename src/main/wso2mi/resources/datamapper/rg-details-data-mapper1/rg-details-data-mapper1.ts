@@ -55,7 +55,7 @@ export function mapFunction(input: Root): OutputRoot {
             maintainer: input.data.metadata.maintainer,
             page: input.data.metadata.page,
             website: input.data.metadata.website
-        },
-    }
+        }
+    };
 }
 
